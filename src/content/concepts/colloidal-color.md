@@ -18,6 +18,8 @@ sources:
     url: https://allaboutglass.cmog.org/definition/gold-ruby
   - label: "Corning Museum of Glass, Glass of the Alchemists: lead crystal and gold ruby, 1650–1750"
     url: https://whatson.cmog.org/exhibitions-galleries/glass-alchemists-lead-crystal-gold-ruby-1650-1750
+  - label: "Adamjee & Carboni, Stained or Luster-Painted Glass from Islamic Lands, Heilbrunn Timeline of Art History, The Metropolitan Museum of Art (2002)"
+    url: https://www.metmuseum.org/essays/stained-or-luster-painted-glass-from-islamic-lands
 ---
 
 Colloidal color in glass comes from metal nanoparticles (gold, copper, or silver) that are grown inside the glass after it is formed and then absorb light. The mechanism is physically distinct from dissolved-ion color: here the absorbing entity is a metallic particle tens of nanometers across, not a single ion. The phenomenon is called **surface plasmon resonance**, and it produces stronger colors than dissolved ions can: the red of gold ruby, the crimson of copper ruby, the yellow of [silver stain](../silver-stain/).
@@ -44,7 +46,7 @@ Gold ruby glass contains actual gold, though very little: the laboratory gold ru
 
 Roman glassmakers did get gold into glass, as the Lycurgus Cup below shows, but only a handful of other Roman dichroic pieces are known, and gold ruby made as a matter of routine starts in 17th-century Europe, usually credited to Kunckel (Freestone and colleagues, 2007). Potsdam ruby vessels date from about 1685 to 1700 and range from pale pink to deep garnet; how much of that range comes from striking rather than gold content is not established here.
 
-Copper ruby follows the same striking logic and is the industrial and historical substitute when gold is too expensive. Medieval reds in [stained glass](../stained-glass/) windows are almost always copper ruby, flashed thin over clear glass because a full-thickness copper ruby sheet looks nearly black (general account, unverified here).
+Copper ruby follows the same striking logic and is the industrial and historical substitute when gold is too expensive. Medieval reds in [stained glass](../stained-glass/) windows are almost always copper ruby, flashed thin over clear glass because a full-thickness copper ruby sheet looks nearly black (general account, unverified here). Copper red was also fired onto the surface of finished glass, centuries before those windows: in Egypt and Syria from the seventh through the ninth century, glass was stained with copper and silver pigments at low temperature, copper giving red, with silver often added to help control the firing (Adamjee and Carboni, Met). That is the surface route of [silver stain](../silver-stain/), run with copper.
 
 ### The Lycurgus Cup
 
