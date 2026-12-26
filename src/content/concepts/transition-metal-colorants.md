@@ -9,6 +9,13 @@ artifacts:
     title: Beer-bottle amber
   - id: wine-bottle-green
     title: Wine-bottle green
+sources:
+  - label: "Cox & Gillies, The X-ray fluorescence analysis of medieval durable blue soda glass from York Minster, Archaeometry 28(1) (1986) 57–68"
+    url: https://doi.org/10.1111/j.1475-4754.1986.tb00374.x
+  - label: "Beerkens, Amber chromophore formation in sulphur- and iron-containing soda-lime-silica glasses (2003)"
+    url: https://doi.org/10.34657/12981
+  - label: "Jaïs, Galoisy, Bellot-Gurlet, Loisel & Calas, Spectroscopic properties of amber chromophore in silicate glasses, Journal of the American Ceramic Society (2025)"
+    url: https://doi.org/10.1111/jace.70316
 ---
 
 Transition metal colorants are the most common source of glass color: metal ions dissolved in the glass melt that absorb visible light by moving electrons between energy levels. This is the chemistry behind nearly every "ordinary" glass color — cobalt blue, bottle green, amethyst, amber, turquoise — and it is ancient. Egyptian glassmakers used cobalt and copper three and a half millennia before anyone could explain why they worked.
@@ -46,11 +53,11 @@ Iron is the unwanted member of the family: commercial sand always carries iron i
 
 ### Chartres blue
 
-The saturated cobalt blue of Chartres Cathedral's 12th- and 13th-century windows, the so-called *bleu de Chartres*, is Co²⁺ in tetrahedral silicate sites, and it has never quite been replicated. Medieval glassmakers used cobalt-bearing materials (the ancestor of what later glassmakers called smalt) sourced from Central European cobalt ores; the specific manganese and arsenic impurities in those ores, and the potash-heavy composition, combine to give a color that modern cobalt glass at similar concentrations does not match exactly. The glass is also visibly heterogeneous, with streaks and bubbles that scatter light in ways flat modern sheet glass does not. As a result the window looks different at different angles and light levels, which photographs convey poorly.
+The saturated cobalt blue of Chartres Cathedral's 12th- and 13th-century windows, the so-called *bleu de Chartres*, is Co²⁺ in tetrahedral silicate sites. The 12th-century blue is not the potash glass usually assumed for medieval windows. Cox and Gillies (1986) analyzed durable 12th-century blue *soda* glass from York Minster and found specimens of similar date, color and composition at Chartres, Old Sarum and Winchester; one group may have been made from Roman or slightly later glass, as Theophilus describes, and they concluded that soda-lime medieval window glass is less rare than had been believed. Potash glass colored with Central European cobalt fits the later, 13th-century and after, French blues better. The glass is also visibly heterogeneous, with streaks and bubbles that scatter light in ways flat modern sheet glass does not. As a result the window looks different at different angles and light levels, which photographs convey poorly.
 
 ### Beer-bottle amber
 
-Amber glass — the color of a beer bottle — is one of the most technically constrained colors in commercial glassmaking. It arises from a ferri-sulfide chromophore: iron (Fe³⁺) and sulfur (S²⁻) interacting in an unusually narrow redox window. The melt must be reducing enough to stabilize S²⁻ while remaining oxidizing enough to keep iron as Fe³⁺; slightly too far in either direction, the amber is lost: the glass turns green (too oxidizing, no sulfur) or black (too reducing, metallic sulfides). Glassmakers control this closely with batch chemistry and furnace atmosphere (see [redox](../redox/)). Amber glass also blocks UV, which protects the hop compounds in beer from light-induced "skunking."
+Amber glass — the color of a beer bottle — is one of the most technically constrained colors in commercial glassmaking. It arises from a ferri-sulfide chromophore: iron (Fe³⁺) and sulfur (S²⁻) interacting in an unusually narrow redox window. The melt must be reducing enough to stabilize S²⁻ while remaining oxidizing enough to keep iron as Fe³⁺; slightly too far in either direction, the amber is lost. Too oxidizing, and the sulfur stays in the glass as colorless sulfate; too reducing, and the Fe³⁺ the chromophore needs becomes Fe²⁺, so the amber weakens and turns greener rather than darkening (Beerkens 2003; a 2025 study found its glasses colorless on both sides of the amber window). Glassmakers control this closely with batch chemistry and furnace atmosphere (see [redox](../redox/)). Amber glass also blocks UV, which protects the hop compounds in beer from light-induced "skunking."
 
 ### Wine-bottle green
 

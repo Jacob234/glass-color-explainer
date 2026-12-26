@@ -7,6 +7,12 @@ sources:
     url: https://www.lehigh.edu/imi/teched/GlassProcess/Lectures/Lecture04_Shelby_ColoredGlass.pdf
   - label: "Volotinen, Mathematical description of absorbance spectra for Fe and Cu doped soda-lime-silica glasses, PhD thesis, University of Sheffield (2007)"
     url: https://etheses.whiterose.ac.uk/id/eprint/6086/
+  - label: "Beerkens, Amber chromophore formation in sulphur- and iron-containing soda-lime-silica glasses (2003)"
+    url: https://doi.org/10.34657/12981
+  - label: "Jaïs, Galoisy, Bellot-Gurlet, Loisel & Calas, Spectroscopic properties of amber chromophore in silicate glasses, Journal of the American Ceramic Society (2025)"
+    url: https://doi.org/10.1111/jace.70316
+  - label: "Paynter & Jackson, Clarity and brilliance: antimony in colourless natron glass explored using Roman glass found in Britain, Archaeological and Anthropological Sciences (2019)"
+    url: https://doi.org/10.1007/s12520-017-0591-5
 ---
 
 Redox, the balance between oxidized and reduced forms of multivalent elements in the melt, is the cross-cutting control variable of glass color. The same batch of raw materials can emerge from the furnace blue-green, yellow-green, amber, or colorless depending on how oxidizing or reducing the melt was. A color recipe therefore has to specify redox conditions as well as composition.
@@ -21,13 +27,13 @@ Every commercial sand batch carries iron impurities, and iron is the most conseq
 
 **Fe³⁺** (ferric iron) absorbs mostly in the ultraviolet. Its strongest band sits just outside the visible near 385 nm, with weaker ones at about 420 and 435 nm; the tail of the first and the two weak bands take out blue-violet, which leaves a pale yellow-green (Shelby). The measured bands this site uses (Volotinen) also carry two fainter bands in the green and red, so a thick wall of oxidized iron glass looks bottle green edge on. A glass with the same iron concentration but all Fe³⁺ instead of Fe²⁺ looks nearly colorless by comparison. It is not amber: the amber of beer bottles needs sulfur, below.
 
-The ferri-sulfide amber of beer bottles is a special case: in a strongly reduced, sulfur-bearing melt, an Fe³⁺–S²⁻ charge-transfer interaction creates an intense brown-amber chromophore. This color exists only in a narrow redox window: slightly too oxidizing and the sulfur is lost, removing the amber; slightly too reducing and metallic sulfides precipitate, turning the glass black. See [transition metal colorants](../transition-metal-colorants/) for the other iron stories.
+The ferri-sulfide amber of beer bottles is a special case: in a reduced, sulfur-bearing melt, an Fe³⁺–S²⁻ charge-transfer interaction creates an intense brown-amber chromophore. This color exists only in a narrow redox window. Too oxidizing, and the sulfur stays in the glass as colorless sulfate. Too reducing, and the Fe³⁺ the chromophore needs is converted to Fe²⁺, so the amber fades toward a weaker, greener tint; it does not turn black (Beerkens 2003). In strongly reduced melts little sulfite survives to make the chromophore at all. See [transition metal colorants](../transition-metal-colorants/) for the other iron stories.
 
 ## Decolorizing
 
 The oldest practical application of glass redox chemistry is making cheap, iron-bearing glass read as colorless. Two approaches:
 
-**Chemical decolorizing** relies on manganese ("glassmaker's soap"), used since Roman times. Added as manganese oxide, it oxidizes the strong-tinting Fe²⁺ to weak-tinting Fe³⁺, and the residual (unreacted) Mn³⁺ carries a faint purple that is roughly complementary to the residual yellow-green of Fe³⁺; the two tints partially cancel to produce a near-neutral glass.
+**Chemical decolorizing** relies on manganese ("glassmaker's soap"), used since Roman times. It was not the only Roman decolorizer: much of the water-clear Roman glass of the 1st to 3rd centuries CE was decolorized with antimony, in a sodium-rich, calcium-poor glass probably from Egypt, while Syro-Palestinian glass was decolorized with manganese (Paynter and Jackson). Added as manganese oxide, it oxidizes the strong-tinting Fe²⁺ to weak-tinting Fe³⁺, and the residual (unreacted) Mn³⁺ carries a faint purple that is roughly complementary to the residual yellow-green of Fe³⁺; the two tints partially cancel to produce a near-neutral glass.
 
 **Physical decolorizing** adds small amounts of absorbers whose colors are complementary to iron's green. Selenium (pink) plus a trace of cobalt (blue) can neutralize iron's green tint. The resulting glass transmits *less* light overall but transmits it neutrally, so it is colorless but slightly gray. Selenium, which produces reds in [selenium ruby](../selenium-ruby/) glass, is here a decolorizer; which role it plays depends on concentration and redox state.
 
